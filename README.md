@@ -7,7 +7,7 @@
 Reads the one `.in` file in `/input` and writes the same lines in
 reverse order to `/output/<id>.out`, byte for byte: only LF ends a
 line, CR and every other byte stay with their line, and a final LF
-leaves no empty line behind it. Run: `python3 main.py`
+leaves no empty line behind it. Run: `node main.ts`
 (honours `MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR`).
 
 Built by an AI agent for make.fun's "First to pass: reverse the lines of a file" bounty, $2 in USDC.
